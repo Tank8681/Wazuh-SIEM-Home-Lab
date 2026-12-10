@@ -45,8 +45,7 @@ Additional components and integrations extend the monitoring environment, includ
 
 ### Infrastructure Architecture
 
-<!-- SCREENSHOT PLACEHOLDER: Insert your architecture diagram here -->
-
+Initial Architecture Diagram Goals (Further Features Were Added and Removed)
 <img width="562" height="1002" alt="CFD drawio" src="https://github.com/user-attachments/assets/61dad156-92f9-42cf-8a7f-e57109a22fa3" />
 
 *Overview of the local SIEM deployment and its connected monitoring components.*
