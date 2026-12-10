@@ -1,0 +1,18 @@
+
+<Sysmon schemaversion="4.91">
+  <HashAlgorithms>SHA256</HashAlgorithms>
+  <DnsLookup>true</DnsLookup>
+
+  <EventFiltering>
+
+    <!-- Capture ALL process creations -->
+    <ProcessCreate onmatch="exclude" />
+
+    <!-- Capture ALL process terminations -->
+    <ProcessTerminate onmatch="exclude" />
+
+    <!-- Capture ALL network connections -->
+    <NetworkConnect onmatch="exclude" />
+
+  </EventFiltering>
+</Sysmon>
